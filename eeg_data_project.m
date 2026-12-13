@@ -1,12 +1,9 @@
 load eeg_data.mat
 
-fs = 250;
-t = (0:length(VEOG)-1)/fs;
-
-plot(t,VEOG)
-title('VEOG signal')
-xlabel('Time (s)')
-ylabel('Amplitude (\muV)')
+% tehdään 3 eri kuvaajaa
+% 1. alkuperäiset EEG-signaalit ja VEOG
+% 2. estimoidut silmänräpäytys häiriöt
+% 3. puhdistetut EEG-signaalit
 
 !git add .
 !git commit -m "uusi komentti"
