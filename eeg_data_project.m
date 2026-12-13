@@ -1,20 +1,15 @@
-% Mene projektikansioon
 cd('C:\Users\jasmi\Downloads\Data-analyysi\harjoitustyö')
 
-% Luo uusi Git-repository
-!git init
+load eeg_data.mat
 
-% Lisää kaikki tiedostot
+fs = 250;
+t = (0:length(VEOG)-1)/fs;
+
+plot(t,VEOG)
+title('VEOG signal')
+xlabel('Time (s)')
+ylabel('Amplitude (\muV)')
+
 !git add .
-
-% Tee ensimmäinen commit
-!git commit -m "Initial commit"
-
-% Lisää GitHub-repository
-!git remote add origin https://github.com/laitjasm/eeg_data_project.git
-
-% Vaihda päähaaran nimeksi main
-!git branch -M main
-
-% Lähetä GitHubiin
-!git push -u origin main
+!git commit -m "Added VEOG plot"
+!git push
