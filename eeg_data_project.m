@@ -9,5 +9,5 @@ xlabel('Time (s)')
 ylabel('Amplitude (\muV)')
 
 !git add .
-!git commit -m "uusi komentti"
+!git commit -m "uusi kommentti"
 !git push
