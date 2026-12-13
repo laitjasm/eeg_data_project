@@ -1,5 +1,3 @@
-cd('C:\Users\jasmi\Downloads\Data-analyysi\harjoitustyö')
-
 load eeg_data.mat
 
 fs = 250;
