@@ -7,4 +7,5 @@ load eeg_data.mat
 
 !git add .
 !git commit -m "uusi komentti"
+!git pull
 !git push
