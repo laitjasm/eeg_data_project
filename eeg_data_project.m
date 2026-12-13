@@ -5,7 +5,3 @@ load eeg_data.mat
 % 2. estimoidut silmänräpäytys häiriöt
 % 3. puhdistetut EEG-signaalit
 
-!git add .
-!git commit -m "uusi komentti"
-!git pull
-!git push
