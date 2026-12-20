@@ -8,7 +8,11 @@ load eeg_data.mat
 
 % alkuperäiset signaalit
 t = 0:0.004:8; % askelpituus on 1/sampling rate
+<<<<<<< HEAD
 b = 600; % signaalien pystysuuntainen siirto kuvaajissa
+=======
+b = 600; % vakiotermi
+>>>>>>> cd3b42881f042c1821ff161b1f3c20daf26fe623
 
 % plotataan signaalit samaan kuvaan
 f1 = figure;
@@ -19,6 +23,7 @@ plot(t,FZ+2*b);
 plot(t,CZ+3*b);
 plot(t,PZ+4*b);
 plot(t,OZ+5*b);
+<<<<<<< HEAD
 
 % kirjoitetaan signaalien nimet y-akselille
 yticks([0, b, 2*b, 3*b, 4*b, 5*b])
@@ -85,3 +90,10 @@ title("Puhdistetut EEG-signaalit");
 grid on;
 hold off;
 
+=======
+% kirjoitetaan signaalien nimet y-akselille
+yticks([0, b, 2*b, 3*b, 4*b, 5*b])
+yticklabels({"VEOG","FPZ","FZ","CZ","PZ","OZ"})
+% vaihdetaan x-akselin nimi
+xlabel("t(s)");
+>>>>>>> cd3b42881f042c1821ff161b1f3c20daf26fe623
